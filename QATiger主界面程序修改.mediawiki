@@ -1,0 +1,29 @@
+=== 各种状态===
+
+刚刚打开，无任何操作<br>
+'''初始状态'''
+* start是红色录屏图标
+* 最后的播放，删除，设置和关于软件 是 enable的，其他都disable
+
+
+
+点击“start” 进入录制状态, 屏幕录制中<br>
+'''录制状态'''
+*  第一个图片变为录制图标，显示recording
+* pause and stop 图标变为enable图标 ， “take screen shot” 变为enable状态
+* "report a bug"图标变为enable状态  (或者为disable状态)
+* 其他全部为 disable状态
+
+屏幕录制中，点击Pause进入暂停状态<br>
+'''暂停状态'''
+* 第一个图标变为 recording图标，显示文字为“continue”。
+*其余所有图标变为灰色，disable 状态
+
+ 
+屏幕录制中，点击Stop按钮停止录制<br>
+* 回到初始状态
+
+
+
+
+
