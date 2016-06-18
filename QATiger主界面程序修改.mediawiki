@@ -11,19 +11,42 @@
 '''录制状态'''
 *  第一个图片变为录制图标，显示recording
 * pause and stop 图标变为enable图标 ， “take screen shot” 变为enable状态
-* "report a bug"图标变为enable状态  (或者为disable状态)
+* "report a bug"图标变为enable状态   
 * 其他全部为 disable状态
 
 屏幕录制中，点击Pause进入暂停状态<br>
 '''暂停状态'''
 * 第一个图标变为 recording图标，显示文字为“continue”。
 *其余所有图标变为灰色，disable 状态
+** 暂停状态下用户只能点击 “继续” 录制。
 
- 
 屏幕录制中，点击Stop按钮停止录制<br>
 * 回到初始状态
 
+屏幕录制中，点击记录帧 按钮<br>
+* 打开 记录帧 dialog
+* 系统自动进入暂停录制状态
+* 完成记录帧后，关闭dialog后，系统自动回到录制状态
+
+屏幕录制中，点击“report a bug” 按钮， 
+* 打开 report bug dialog
+* 停止当前录制， 系统自动回到初始状态。 
+* 可以选择导出录屏
+* 可以连续导出多个bug录屏
+ 
+
+最后,四个按钮，必须在'''初始状态'''才是enable的，其他时间均disable
+* 打开并播放录制文件
+* 删除
+* 设置
+* 关于
+
+*这四个图标应该放在一起（底部位置）
+*其中任何按钮不会影响其他按钮的状态 
 
 
+
+
+ 
 
 
