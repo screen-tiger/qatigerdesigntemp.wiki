@@ -82,3 +82,8 @@ margin:
 一个commondialog的例子：<br>
 [[https://github.com/screen-tiger/qatigerdesigntemp/blob/master/todo/commonDialog2.png]]
 <br>
+
+
+===== 导出bug =====
+
+===== take screenshot =====
