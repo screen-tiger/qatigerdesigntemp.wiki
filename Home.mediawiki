@@ -11,18 +11,31 @@ Splash
 *386x250 splash screen 
 * windows standard 620x300 splash 
 
-small icons:
-* 16x16
-* 32x32
-* 48x48
+small icons
+* 16x16 (windows small icon )
+* 32x32 (the task bar icon )
+* 48x48 
 * 256X256
 
 other icons size may needed:
 * 64x64
 * 128x128
 
+===== QATiger Icons=====
+#the QATiger product icon 
+#* this is the main icon to represent the QATiger product
+#*16x16 for windows dialog icon in the top left, also for the browser tab icon 
+#*32x32 the main QATiger's windows toolbar icon 
+#* as quite small ,just use a sized bug icons like  [[https://github.com/screen-tiger/qatigerdesigntemp/blob/master/icons/bug.png]]
+#* 96x96 or other similar size for put on web page 
+#** looks like, not consider colors  [[https://github.com/screen-tiger/qatigerdesigntemp/blob/master/todo/qatiger96.png]]
+#** the following is techsmith's product image on for reference
+#** [[https://github.com/screen-tiger/qatigerdesigntemp/blob/master/techsmithicon/Camtasia-96-Icon.png]]
+#** [[https://github.com/screen-tiger/qatigerdesigntemp/blob/master/techsmithicon/Relay-96-Icon-Blue.png]]
+#** [[https://github.com/screen-tiger/qatigerdesigntemp/blob/master/techsmithicon/Snagit-96-Icon.png]]
 
-
-
-
+# the find bug icon [[https://github.com/screen-tiger/qatigerdesigntemp/blob/master/icons/bug.png]]
+#* 16x16 needed 
+#* 32x32 needed 
+# 
 
