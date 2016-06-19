@@ -26,14 +26,16 @@ other icons size may needed:
 #* this is the main icon to represent the QATiger product
 #*16x16 for windows dialog icon in the top left, also for the browser tab icon 
 #*32x32 the main QATiger's windows toolbar icon 
-#* as quite small ,just use a sized bug icons like  [[https://github.com/screen-tiger/qatigerdesigntemp/blob/master/icons/bug.png]]
+#** if possible , the above two small icon is a bug in a screen, sth like (not consider color ):[[https://github.com/screen-tiger/qatigerdesigntemp/blob/master/todo/qatiger96.png]]
+#** or as quite small ,just use a sized bug icons like  [[https://github.com/screen-tiger/qatigerdesigntemp/blob/master/icons/bug.png]]
 #* 96x96 or other similar size for put on web page 
 #** looks like, not consider colors  [[https://github.com/screen-tiger/qatigerdesigntemp/blob/master/todo/qatiger96.png]]
 #** the following is techsmith's product image on for reference
 #** [[https://github.com/screen-tiger/qatigerdesigntemp/blob/master/techsmithicon/Camtasia-96-Icon.png]]   [[https://github.com/screen-tiger/qatigerdesigntemp/blob/master/techsmithicon/Relay-96-Icon-Blue.png]][[https://github.com/screen-tiger/qatigerdesigntemp/blob/master/techsmithicon/Snagit-96-Icon.png]]
 
+
 # the find bug icon [[https://github.com/screen-tiger/qatigerdesigntemp/blob/master/icons/bug.png]]
-#* 16x16 needed 
-#* 32x32 needed 
-# 
+#* 16x16 needed, use common white like color , instead of the red color already used as the QATiger's program icon in small size 
+
+
 
