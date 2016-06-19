@@ -74,6 +74,8 @@ a common dialog design, using eclipse's dialog as UI design example :<br>
 margin: 
 *上部title area,高68 
 ** 最右边可选image 75x66 ,例如 [[https://github.com/screen-tiger/qatigerdesigntemp/blob/master/todo/rightpic_75x66.png]]
+** image 的背景图片，新作image可以在此背景上做。 
+
 *中间部分四周margin ， 左右16， 上部12 ， 下一般留 50没有任何东西
 *底部。 高46 
 ** button上 11， 下 13 ，右13. 如多个button，中间为6 
@@ -84,6 +86,61 @@ margin:
 <br>
 
 
+
 ===== 导出bug =====
+上方文字：
+* 粗体: Export screen videos to report bugs 
+* 一般：Before export, select starting and ending frame potion 
+* 图片：[[https://github.com/screen-tiger/qatigerdesigntemp/blob/master/todo/debug_wiz.png]]
+* 下方button：   "Close"
+
+contents:<br>
+*row 1:    label "start:" , dropdownlist to select 
+*row 2:    label "end:  " , dropdownlist to select
+*row 3:    button "Export"
 
 ===== take screenshot =====
+上方文字：
+* 粗体: Take a snapshot at current screen   
+* 一般：Choose one type of snapshot first  
+* 图片：[[https://github.com/screen-tiger/qatigerdesigntemp/blob/master/todo/page.png]]
+** this picture is just background with no detail, will create one later on 
+* 下方button：  "OK" , "Close"
+** once user click "OK" button, will add the screenshot. 
+contents:<br>
+*row 1:    label "Write description:(optional)" ,  
+*row 2:    a big text area for input description. (with h and v scroll if user input a lot. )
+
+
+===== Delete all recorded contents=====
+A confirm dialog which opened, whether user will delete all contents in the recording directory.<br>
+If user choose "OK",then delete all. if choose "Cancel" then do nothing 
+
+
+===== Settings =====
+Settings dialog will be based on common dialog . <br>
+
+上方文字：
+* 粗体: Change the settings    
+* 一般： 
+* 图片：[[https://github.com/screen-tiger/qatigerdesigntemp/blob/master/todo/page.png]]
+** this picture is just background with no detail, will create one later on 
+* 下方button： "Close"
+contents:<br>
+整个风格类似
+* [[https://github.com/screen-tiger/qatigerdesigntemp/blob/master/todo/commonDialog.png]]
+** 每个tab代表一类setting
+** tabs： Recording ，File Storage 
+
+
+
+
+
+
+
+
+
+
+
+
+
