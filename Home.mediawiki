@@ -21,7 +21,7 @@ other icons size may needed:
 * 64x64
 * 128x128
 
-===== QATiger Icons=====
+===== QATiger Icons needed=====
 #the QATiger product icon 
 #* this is the main icon to represent the QATiger product
 #*16x16 for windows dialog icon in the top left, also for the browser tab icon 
@@ -45,5 +45,9 @@ The following items also need small icons, use common white like color :
 * "about" ,[[https://github.com/screen-tiger/qatigerdesigntemp/blob/master/icons/info_b.png]],need 16x16  icon
 
 the player button , [[https://github.com/screen-tiger/qatigerdesigntemp/blob/master/icons/folder_b.png]], need 2 sized icon, for dialog and toolbar icon 
-* 16x16
-* 32x32 
+* 16x16, for dialog's left right small icons 
+* 32x32, window program icon on windows  main task bar. 
+use red color, like the bug one ,
+
+
+ ===== QATiger dialog design needed =====
