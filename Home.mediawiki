@@ -47,10 +47,28 @@ The following items also need small icons, use common white like color :
 the player button , [[https://github.com/screen-tiger/qatigerdesigntemp/blob/master/icons/folder_b.png]], need 2 sized icon, for dialog and toolbar icon 
 * 16x16, for dialog's left right small icons 
 * 32x32, window program icon on windows  main task bar. 
-use red color, like the bug one ,
+can use red color, like the bug one  
+<br>
 
 the help icon which appear on every window and dialog, after click it, will navigate to the related online documentation page. 
 * sth like [[https://github.com/screen-tiger/qatigerdesigntemp/blob/master/todo/helpicon_32.png]]
 ** size 32x32
 
-===== QATiger dialog design needed =====
+==== 非主窗口设计 ====
+a common dialog style should be exist for all kinds of dialog, these dialog not include the main windows, but are other dialogs, like settings, etc... 
+
+===== dialog in QATiger =====
+following dialog need to be designed. 
+
+# "Catch bugs”
+# "Take screen shot"
+# "Delete Recorded Screen Video"
+# "Settings"
+# "About QATiger"
+
+please note that  ""Playback screen video" is a separate program instead of a dialog. 
+<br>
+
+a common dialog design, using eclipse's dialog as UI design example :<br>
+
+
