@@ -49,5 +49,8 @@ the player button , [[https://github.com/screen-tiger/qatigerdesigntemp/blob/mas
 * 32x32, window program icon on windows  main task bar. 
 use red color, like the bug one ,
 
+the help icon which appear on every window and dialog, after click it, will navigate to the related online documentation page. 
+* sth like [[https://github.com/screen-tiger/qatigerdesigntemp/blob/master/todo/helpicon_32.png]]
+** size 32x32
 
- ===== QATiger dialog design needed =====
+===== QATiger dialog design needed =====
