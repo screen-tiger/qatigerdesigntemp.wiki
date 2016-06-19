@@ -80,5 +80,5 @@ margin:
 ** help button, 左13，下9，上5 大小 32x32
 
 一个commondialog的例子：<br>
-*https://github.com/screen-tiger/qatigerdesigntemp/blob/master/todo/commonDialog2.png
-
+[[https://github.com/screen-tiger/qatigerdesigntemp/blob/master/todo/commonDialog2.png]]
+<br>
