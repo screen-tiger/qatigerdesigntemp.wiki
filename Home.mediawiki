@@ -30,9 +30,7 @@ other icons size may needed:
 #* 96x96 or other similar size for put on web page 
 #** looks like, not consider colors  [[https://github.com/screen-tiger/qatigerdesigntemp/blob/master/todo/qatiger96.png]]
 #** the following is techsmith's product image on for reference
-#** [[https://github.com/screen-tiger/qatigerdesigntemp/blob/master/techsmithicon/Camtasia-96-Icon.png]]
-#** [[https://github.com/screen-tiger/qatigerdesigntemp/blob/master/techsmithicon/Relay-96-Icon-Blue.png]]
-#** [[https://github.com/screen-tiger/qatigerdesigntemp/blob/master/techsmithicon/Snagit-96-Icon.png]]
+#** [[https://github.com/screen-tiger/qatigerdesigntemp/blob/master/techsmithicon/Camtasia-96-Icon.png]]   [[https://github.com/screen-tiger/qatigerdesigntemp/blob/master/techsmithicon/Relay-96-Icon-Blue.png]][[https://github.com/screen-tiger/qatigerdesigntemp/blob/master/techsmithicon/Snagit-96-Icon.png]]
 
 # the find bug icon [[https://github.com/screen-tiger/qatigerdesigntemp/blob/master/icons/bug.png]]
 #* 16x16 needed 
