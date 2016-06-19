@@ -72,3 +72,10 @@ please note that  ""Playback screen video" is a separate program instead of a di
 a common dialog design, using eclipse's dialog as UI design example :<br>
 
 
+
+margin: 
+*上部title area,高68 
+*中间部分四周margin ， 左右16， 上部12 ， 下一般留 50没有任何东西
+*底部。 高46 
+** button上 11， 下 13 ，右13. 如多个button，中间为6 
+** help button, 左13， 
