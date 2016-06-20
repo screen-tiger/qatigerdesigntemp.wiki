@@ -38,7 +38,7 @@ other icons size may needed:
 #* 16x16 needed, use common white like color , instead of the red color already used as the QATiger's program icon in small size 
 
 
-The following items also need small icons, use common white like color :
+The following items also need small icons, use common white like color , or other color like, which need to put in normal windows's top bar. :
 * "taken screen shot" icon, [[https://github.com/screen-tiger/qatigerdesigntemp/blob/master/icons/camera_b.png]],  need 16x16 icon   
 * "delete",[[https://github.com/screen-tiger/qatigerdesigntemp/blob/master/icons/trash_b.png]], need 16x16 icon
 * "setting",[[https://github.com/screen-tiger/qatigerdesigntemp/blob/master/icons/setting_b.png]], need 16x16 icon
