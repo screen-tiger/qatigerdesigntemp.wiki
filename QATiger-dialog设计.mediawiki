@@ -48,7 +48,7 @@ contents:<br>
 * 一般：Choose one type of snapshot first  
 * 图片：[[https://github.com/screen-tiger/qatigerdesigntemp/blob/master/todo/page.png]]
 ** this picture is just background with no detail, will create one later on 
-* 下方button：  "OK" , "Close"
+* 下方button：  "OK" , "Cancel"
 ** once user click "OK" button, will add the screenshot. 
 contents:<br>
 *row 1:    label "Write description:(optional)" ,  
@@ -68,7 +68,7 @@ Settings dialog will be based on common dialog . <br>
 * 一般： 
 * 图片：[[https://github.com/screen-tiger/qatigerdesigntemp/blob/master/todo/page.png]]
 ** this picture is just background with no detail, will create one later on 
-* 下方button： "Close"
+* 下方button： "Apply All", "Cancel"
 contents:<br>
 整个风格类似
 * [[https://github.com/screen-tiger/qatigerdesigntemp/blob/master/todo/commonDialog.png]]
