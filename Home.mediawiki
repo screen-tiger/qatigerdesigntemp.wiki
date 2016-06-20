@@ -132,14 +132,37 @@ contents:<br>
 ** 每个tab代表一类setting
 ** tabs： Recording ，File Storage 
 
+Recording里面可以选择 录制速度<br>
+<br>
+file storage 里面可以选择recording 存储路径
+<br>
 
 
 
 
 
+===== About QATiger =====
+"About QATiger" dialog will be based on common dialog . <br>
 
+上方文字：
+* 粗体: About this software    
+* 一般：
+* 图片：[[https://github.com/screen-tiger/qatigerdesigntemp/blob/master/todo/page.png]]
+** this picture is just background with no detail, will create one later on 
+* 下方button： "Close"
+contents:<br>
+整个风格类似
+* [[https://github.com/screen-tiger/qatigerdesigntemp/blob/master/todo/commonDialog.png]]
+** 每个tab代表一 个相关界面
+** tabs： "About" ，"License", "Next Version", "QATiger Community"
 
+"About" Tab, 显示QATiger图片，并且当前的license类型和日期 
+<br>
+其中 "License" 为现在的about窗口内容
+<br>
 
+其他设计中 
+<br>
 
 
 
