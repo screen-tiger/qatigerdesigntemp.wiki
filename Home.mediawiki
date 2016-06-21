@@ -7,11 +7,11 @@ Welcome to the qatigerdesigntemp wiki!
 ===图标设计===
 
 ==== QATiger ====
-Splash 
+大图片
 *386x250 splash screen 
 * windows standard 620x300 splash 
 
-small icons
+小图标
 * 16x16 (windows small icon )
 * 32x32 (the task bar icon )
 * 48x48 
