@@ -9,11 +9,14 @@
 * 第一页           493*312
 * 2,3,4 安装页面   493*58
 
-
-
-=== picpic图片的样子 ===
+=== picpic安装图片的样子 ===
 * [[https://github.com/screen-tiger/qatigerdesigntemp/blob/master/installation/PicPic%20install%20.png]]
 * [[https://github.com/screen-tiger/qatigerdesigntemp/blob/master/installation/picpicinstall2.png]]
+
+=== 需求图片的样子===
+大小正确
+* [[https://github.com/screen-tiger/qatigerdesigntemp/blob/master/installation/example.png]]
+* [[https://github.com/screen-tiger/qatigerdesigntemp/blob/master/installation/example2.png]]
 
 
 
