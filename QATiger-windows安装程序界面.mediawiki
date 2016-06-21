@@ -11,6 +11,14 @@
 
 
 
+=== picpic图片的样子 ===
+* [[https://github.com/screen-tiger/qatigerdesigntemp/blob/master/installation/PicPic%20install%20.png]]
+* [[https://github.com/screen-tiger/qatigerdesigntemp/blob/master/installation/picpicinstall2.png]]
+
+
+
+
+
 
 
 
